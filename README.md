@@ -2,7 +2,7 @@ Hi, I'm Ryan. I'm a principal software engineer and founder. I help small busine
 
 I'm open to contract or full-time work in AI automation, Ruby on Rails, or full-stack engineering. [Get in touch](mailto:ryan@heneise.com).
 
-I have spent two decades building web applications end to end: shaping the product, drawing the schema, writing the CSS, carrying the pager. I run projects on Shape Up — fixed time, variable scope — because that is how large things actually get finished.
+I have spent two decades building web applications end to end: shaping the product, drawing the schema, writing the CSS, carrying the pager. I love Shape Up — fixed time, variable scope — because that is how large things actually get finished, and I am also competent with Agile.
 
 <p>
 <a href="https://heneise.com"><img src="https://img.shields.io/badge/Website-heneise.com-1f2937?style=flat-square" alt="Website"></a>
@@ -16,17 +16,21 @@ I have spent two decades building web applications end to end: shaping the produ
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 <b>AI automation</b><br>
 <a href="https://unwastemytime.com">Unwaste My Time</a> (Adjutorium LLC dba Unwaste My Time) helps owners find the work that repeats and hand it to systems that actually do it. <a href="https://leadradish.com">Lead Radish</a> (Adjutorium LLC dba Lead Radish) is an AI assistant for trades and local shops: it picks up when you can't, texts back missed callers, follows up, and asks for reviews.
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 <b>Ruby on Rails</b><br>
-I fell for Rails the year it arrived and never really left. I still build and run products on it, including <a href="https://memberdrive.org">MemberDrive</a>, and I work in the Shape Up / 37signals tradition of fixed time and variable scope.
+I fell for Rails the year it arrived and never really left. I still build and run products on it, including <a href="https://memberdrive.org">MemberDrive</a>.
 </td>
-<td width="33%" valign="top">
+<td width="25%" valign="top">
 <b>Full-stack engineering</b><br>
 Product work end to end: architecture, data, the UI, and the pager. Most recently I was Principal Architect Engineer and later VP of Engineering at <a href="https://gierd.com">Gierd</a>, on marketplace orchestration and pricing intelligence for brands selling across Amazon, eBay, and Walmart.
+</td>
+<td width="25%" valign="top">
+<b>Product & project delivery</b><br>
+I work in the Shape Up / 37signals tradition of fixed time and variable scope, and I am competent with Agile. I design PRDs with project managers and structure the work into issues for the engineering team.
 </td>
 </tr>
 </table>
@@ -86,8 +90,8 @@ AI-automation consulting for small business owners: find the work that repeats a
 - [Booster Stage](https://boosterstage.com) — A web development agency I founded and ran from 2004 to 2019, delivering custom software on Shape Up cycles.
 
 **Engineering roles**
-- [Gierd](https://gierd.com) (2024–2026) — Principal Architect Engineer and later VP of Engineering. Marketplace orchestration, syndication, and competitive pricing intelligence for brands selling across Amazon, eBay, and Walmart.
-- [SRS Acquiom](https://srsacquiom.com) — Senior software engineer on a virtual data room platform serving the M&A industry.
+- [Gierd](https://gierd.com) (2024–2026) — Principal Architect Engineer and later VP of Engineering. Marketplace orchestration, syndication, and competitive pricing intelligence for brands selling across Amazon, eBay, and Walmart. I worked closely with project managers to design PRDs and structure work into issues for the engineering team.
+- [SRS Acquiom](https://srsacquiom.com) — Senior Developer on a virtual data room platform serving the M&A industry, while the company transitioned to Agile.
 - [Swan Bitcoin](https://swanbitcoin.com) (2022) — Senior full-stack engineer on swanbitcoin.com for individual and institutional investors.
 - [Dime Giving](https://dimegiving.com) (2019–2022) — Wrote the first line of code and led the team, building an online donation platform on a double-entry accounting core.
 - CareGrove (2020)
